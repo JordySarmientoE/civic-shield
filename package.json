@@ -1,0 +1,37 @@
+{
+  "name": "civic-shield",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "ingest": "tsx scripts/run-ingestion.ts",
+    "reprocess-signals": "tsx scripts/reprocess-signals.ts",
+    "add-candidate": "tsx scripts/add-candidate.ts",
+    "add-document": "tsx scripts/add-document.ts",
+    "add-claim": "tsx scripts/add-claim.ts",
+    "seed:official-candidates": "tsx scripts/seed-official-candidates.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "cheerio": "1.0.0-rc.12",
+    "dotenv": "^16.4.5",
+    "fast-xml-parser": "^4.3.6",
+    "next": "^14.2.30",
+    "pg": "^8.12.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/pg": "^8.11.6",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.3",
+    "vitest": "^2.0.3"
+  }
+}
